@@ -1,0 +1,38 @@
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).exe
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).deps.json
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).runtimeconfig.json
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).dll
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).pdb
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\InputInterceptor.dll
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).csproj.AssemblyReference.cache
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom_Winform_.Form1.resources
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).csproj.GenerateResource.cache
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).AssemblyInfoInputs.cache
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).AssemblyInfo.cs
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).csproj.CoreCompileInputs.cache
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_Loc.FAC59CDE.Up2Date
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).dll
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\refint\ATAS_LockZoom(Winform).dll
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).pdb
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).genruntimeconfig.cache
+D:\Desktop\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ref\ATAS_LockZoom(Winform).dll
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).exe
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).deps.json
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).runtimeconfig.json
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).dll
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\ATAS_LockZoom(Winform).pdb
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\bin\Debug\net8.0-windows\InputInterceptor.dll
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).csproj.AssemblyReference.cache
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom_Winform_.Form1.resources
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).csproj.GenerateResource.cache
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).AssemblyInfoInputs.cache
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).AssemblyInfo.cs
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).csproj.CoreCompileInputs.cache
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_Loc.FAC59CDE.Up2Date
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).dll
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\refint\ATAS_LockZoom(Winform).dll
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).pdb
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ATAS_LockZoom(Winform).genruntimeconfig.cache
+D:\Desktop\all about money\ATAS_LockZoom\ATAS_LockZoom(Winform)\obj\Debug\net8.0-windows\ref\ATAS_LockZoom(Winform).dll
